@@ -8,7 +8,7 @@
    ========================================================================== */
 
 /* نسخة الكاش: ارفع هذا الرقم بعد كل تغيير */
-var CACHE_VERSION = 'v5';
+var CACHE_VERSION = 'v6';
 
 var CACHE_NAME = 'afkar-cache-' + CACHE_VERSION;
 
